@@ -1,5 +1,7 @@
 # Pligt-pilot
 
+<a href="https://ko-fi.com/clahen86"><img src="https://storage.ko-fi.com/cdn/kofi3.png?v=6" height="44" alt="Buy me a coffee at ko-fi.com"></a>
+
 Pligter, penge og ønsker til hele familien, som en Home Assistant add-on.
 
 Børnene åbner et personligt link på telefon eller tablet. Ingen HA-konto, ingen kodeord. Du godkender med ét tryk.
@@ -109,6 +111,3 @@ Dette repo er selvstændigt og ændrer intet i Energy Pilot, Heat-pilot eller an
 
 MIT
 
----
-
-☕ If it makes your home better, you can [buy me a coffee on Ko-fi](https://ko-fi.com/clahen86). Thank you!

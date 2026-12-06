@@ -1,5 +1,7 @@
 # Changelog – Pligt-pilot
 
+☕ Like it? [Buy me a coffee on Ko-fi](https://ko-fi.com/clahen86) – thank you!
+
 Newest first. Each version lists what changed since the one before.
 
 ## 0.27.2 – 2026-11-25
