@@ -108,3 +108,7 @@ Dette repo er selvstændigt og ændrer intet i Energy Pilot, Heat-pilot eller an
 ## Licens
 
 MIT
+
+---
+
+☕ If it makes your home better, you can [buy me a coffee on Ko-fi](https://ko-fi.com/clahen86). Thank you!
