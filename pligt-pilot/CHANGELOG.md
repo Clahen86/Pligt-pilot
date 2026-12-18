@@ -6,6 +6,9 @@ Like it? A coffee helps me keep making it – thank you! ☕
 
 Newest first. Each version lists what changed since the one before.
 
+## 0.27.3 – 2026-12-18
+- Bugfix
+
 ## 0.27.2 – 2026-11-25
 
 - One-off task: the sheet scrolls, so "Send" can always be reached - with several children picked (Each their own / First come) it was pushed off the screen on a phone
